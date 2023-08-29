@@ -1,5 +1,7 @@
 Welcome to the AppMessenger wiki!  
-Pro版历史更新记录
+Pro版历史更新记录  
+v0.4.2更新提示  
+1、新增全局异常检测、启用VPN服务检测、WebView潜在XSS攻击检测 
 
 v0.4.1更新提示  
 1、新增加固特征  
