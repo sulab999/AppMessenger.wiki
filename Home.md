@@ -1,6 +1,6 @@
 Welcome to the AppMessenger wiki!  
 Pro版历史更新记录  
-v0.4.2更新  
+v0.4.3更新  
 1、新增加固规则  
 2、修复漏洞检测bug,优化漏洞检测逻辑  
 3、新增危险ProtectionLevel权限检测,WebView系统隐藏接口未移除漏洞,WebView组件忽略SSL证书验证错误漏洞,应用克隆风险,发送广播信息泄漏风险,SD卡数据泄漏风险,日志数据泄漏风险,加密算法不安全使用风险  
