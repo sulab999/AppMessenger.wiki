@@ -1,5 +1,9 @@
 Welcome to the AppMessenger wiki!  
 Pro版历史更新记录  
+v0.4.4更新  
+1、修复检测卡死bug  
+2、新增webp格式图标解析  
+
 v0.4.3更新  
 1、新增加固规则  
 2、修复漏洞检测bug,优化漏洞检测逻辑  
