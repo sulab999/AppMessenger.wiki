@@ -1,5 +1,10 @@
 Welcome to the AppMessenger wiki!  
 Pro版历史更新记录  
+v0.4.6更新  
+1、增加sdkversion对应的安卓api  
+2、增加文件大小以MB为单位显示  
+3、优化搜索  
+
 v0.4.5更新  
 1、修复解析bug
 
