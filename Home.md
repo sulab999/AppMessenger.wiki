@@ -1,5 +1,11 @@
 Welcome to the AppMessenger wiki!  
 Pro版历史更新记录  
+v0.5.5更新  
+1、新增敏感信息检测：高德、友盟等sdk的apikey  
+2、新增检测：支持的签名版本  
+3、优化安装方式  
+4、优化一些bug
+
 v0.4.9更新  
 1、修复解析bug  
 2、优化检测提示
