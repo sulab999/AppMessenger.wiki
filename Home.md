@@ -1,5 +1,5 @@
 Welcome to the AppMessenger wiki!  
-Pro版历史更新记录  
+# Pro版历史更新记录  
 v0.5.6更新  
 1、优化进程卡死bug  
 2、兼容intel版mac
